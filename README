@@ -1,0 +1,5 @@
+Webrays is a project to show a funny usage of inter-tab communication and
+synchronization in JavaScript via shared storage and BroadcastChannel.
+
+Simply open 2 (or more) tabs on the html file and have fun moving them on your
+screen.
